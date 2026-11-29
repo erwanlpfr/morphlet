@@ -1,0 +1,1 @@
+{"version":3,"file":"tray-trigger.interface.d.ts","sourceRoot":"","sources":["../../../../src/interfaces/tray-trigger.interface.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,cAAc,EAAE,MAAM,cAAc,CAAC;AAEnD,UAAU,eAAgB,SAAQ,cAAc;IAC9C,OAAO,CAAC,EAAE,OAAO,CAAC;CACnB;AAED,UAAU,iBAAkB,SAAQ,eAAe;IACjD,KAAK,CAAC,EAAE,OAAO,CAAC;CACjB;AAED,YAAY,EAAE,eAAe,EAAE,iBAAiB,EAAE,CAAC"}

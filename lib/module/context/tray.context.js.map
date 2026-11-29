@@ -1,0 +1,1 @@
+{"version":3,"names":["createContext","TrayContext","TrayBodyContext"],"sourceRoot":"../../../src","sources":["context/tray.context.ts"],"mappings":";;AAAA,SAASA,aAAa,QAAQ,OAAO;AAGrC,MAAMC,WAAW,gBAAGD,aAAa,CAAsB,IAAI,CAAC;AAC5D,MAAME,eAAe,gBAAGF,aAAa,CAA4B,IAAI,CAAC;AACtE,SAASC,WAAW,EAAEC,eAAe","ignoreList":[]}

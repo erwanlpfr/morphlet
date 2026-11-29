@@ -1,0 +1,1 @@
+{"version":3,"names":["StyleSheet","sectionStyles","create","section","flexShrink","zIndex"],"sourceRoot":"../../../../src","sources":["components/shared/section-styles.ts"],"mappings":";;AAAA,SAASA,UAAU,QAAQ,cAAc;AAEzC,MAAMC,aAAa,GAAGD,UAAU,CAACE,MAAM,CAAC;EACtCC,OAAO,EAAE;IACPC,UAAU,EAAE,CAAC;IACbC,MAAM,EAAE;EACV;AACF,CAAC,CAAC;AAEF,SAASJ,aAAa","ignoreList":[]}

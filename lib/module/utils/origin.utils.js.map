@@ -1,0 +1,1 @@
+{"version":3,"names":["findNodeHandle","resolveOriginTag","instance"],"sourceRoot":"../../../src","sources":["utils/origin.utils.ts"],"mappings":";;AAAA,SAASA,cAAc,QAAQ,cAAc;AAI7C,MAAMC,gBAAgB,GAAIC,QAAkB,IAC1CF,cAAc,CAACE,QAAQ,CAAC,IAAI,IAAI;AAElC,SAASD,gBAAgB","ignoreList":[]}

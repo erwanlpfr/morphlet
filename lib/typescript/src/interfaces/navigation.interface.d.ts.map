@@ -1,0 +1,1 @@
+{"version":3,"file":"navigation.interface.d.ts","sourceRoot":"","sources":["../../../../src/interfaces/navigation.interface.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,cAAc,EAAE,MAAM,mBAAU,CAAC;AAE/C,UAAU,WAAW;IACnB,OAAO,EAAE,MAAM,EAAE,CAAC;IAClB,SAAS,EAAE,cAAc,CAAC;CAC3B;AAED,YAAY,EAAE,WAAW,EAAE,CAAC"}

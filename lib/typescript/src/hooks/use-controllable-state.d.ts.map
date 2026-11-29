@@ -1,0 +1,1 @@
+{"version":3,"file":"use-controllable-state.d.ts","sourceRoot":"","sources":["../../../../src/hooks/use-controllable-state.ts"],"names":[],"mappings":"AAEA,QAAA,MAAM,oBAAoB,GAAI,CAAC,EAC7B,MAAM,CAAC,GAAG,SAAS,EACnB,aAAa,CAAC,EACd,UAAU,CAAC,CAAC,KAAK,EAAE,CAAC,KAAK,IAAI,CAAC,GAAG,SAAS,KACzC,CAAC,CAAC,EAAE,CAAC,KAAK,EAAE,CAAC,KAAK,IAAI,CAwBxB,CAAC;AAEF,OAAO,EAAE,oBAAoB,EAAE,CAAC"}
