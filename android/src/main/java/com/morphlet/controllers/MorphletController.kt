@@ -209,7 +209,7 @@ class MorphletController(private val reactContext: ThemedReactContext) {
 
     delegate?.controllerWillDismiss(interactive)
     hideKeyboard()
-    dialog?.window?.addFlags(WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE)
+    attachedDialog()?.window?.addFlags(WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE)
 
     val origin = morphableOriginView()
     val card = window?.card
@@ -319,6 +319,11 @@ class MorphletController(private val reactContext: ThemedReactContext) {
     newDialog.show()
     return windowView
   }
+
+  // A recreated activity removes the dialog window before React drops the tray, and the window
+  // manager throws on any later call to that window, Dialog.dismiss() included.
+  private fun attachedDialog(): Dialog? =
+    dialog?.takeIf { it.window?.decorView?.isAttachedToWindow == true }
 
   private fun shareViewTreeOwners(activity: Activity, dialog: Dialog) {
     val decorView = dialog.window?.decorView ?: return
@@ -590,7 +595,7 @@ class MorphletController(private val reactContext: ThemedReactContext) {
     windowView?.card?.content = null
     touchRoot.translationX = 0f
     touchRoot.translationY = 0f
-    dialog?.dismiss()
+    attachedDialog()?.dismiss()
     dialog = null
     window = null
 
