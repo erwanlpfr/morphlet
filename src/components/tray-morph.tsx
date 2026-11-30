@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { useContext } from 'react';
-import { View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 
 import { COMPONENT_NAMES, TRAY_DEFAULTS } from '../constants';
 import { TrayContext } from '../context';
@@ -13,6 +13,7 @@ const TrayMorph: React.FC<ITrayMorphProps> = ({
   transition,
   duration,
   spring,
+  style,
   children,
   ...rest
 }: ITrayMorphProps): React.JSX.Element => {
@@ -30,14 +31,21 @@ const TrayMorph: React.FC<ITrayMorphProps> = ({
         context?.springs,
         rootDuration
       )}
+      style={[styles.shrink, style]}
       {...rest}
     >
-      <View key={String(value)} collapsable={false}>
+      <View key={String(value)} collapsable={false} style={styles.shrink}>
         {children}
       </View>
     </MorphletSwitchView>
   );
 };
+
+const styles = StyleSheet.create({
+  shrink: {
+    flexShrink: 1,
+  },
+});
 
 TrayMorph.displayName = COMPONENT_NAMES.MORPH;
 
